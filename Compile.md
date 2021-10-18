@@ -1,0 +1,3 @@
+- git clone --recurse-submodules https://github.com/hiperiondev/hpsdr-p1-rpitx
+- cd hpsdr-p1-rpitx/build
+- make
