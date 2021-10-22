@@ -1,17 +1,17 @@
 hpsdr-p1-rpitx [flags]
 
+
+```
 flags:
-- -atlas:  
-- -hermes: 
-- -griffin: 
-- -angelia: 
-- -orion: 
-- -orion2: 
-- -hermeslite:
-- -hermeslite2: 
-- -c25 :
-- -diversity:  
-- -P1:
-- -P2:
-- -debug:
-- -iqburst:
+-atlas:       ATLAS emulation. ATLAS bus with Mercury/Penelope boards
+-hermes:      HERMES emulation. ANAN10, ANAN100
+-griffin:     GRIFFIN emulation.
+-angelia:     ANGELIA emulation. ANAN100D
+-orion:       ORION emulation. ANAN200D
+-orion2:      ORION2 emulation. ANAN7000, ANAN8000
+-hermeslite:  HERMES LITE emulation.
+-hermeslite2: HERMES LITE 2 emulation.
+-c25:         C25 emulation. RedPitaya based boards with fixed ADC connections
+-debug:       Show console messages.
+-iqburst:     Set buffer width for librpitx burst (default 100).
+```
