@@ -1,5 +1,5 @@
 WARNING! start as root!
-
+```
 # hpsdr-p1-rpitx [flags]
 or (better)
 # nice -n 0 hpsdr-p1-rpitx [flags]
@@ -7,7 +7,6 @@ or (better)
 example:
 # nice -n 0 /home/pi/hpsdr-p1-rpitx -debug -iqburst 100
 
-```
 flags:
 -atlas:       ATLAS emulation. ATLAS bus with Mercury/Penelope boards
 -hermes:      HERMES emulation. ANAN10, ANAN100
