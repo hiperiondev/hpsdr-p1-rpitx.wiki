@@ -1,6 +1,6 @@
 The whole system is very dependent on times and interrupts. 
 This can interfere with communications (UART, WIFI, etc), using Ethernet over USB is very stable.
-To configure it you must use the scripts found in the directory usb-ethernet: 
+To configure it you can use the scripts found in the directory usb-ethernet: 
 - Add dtoverlay=dwc2 to the /boot/config.txt
 - Add modules-load=dwc2 to the end of /boot/cmdline.txt
 - Install dnsmasq: apt-get install dnsmasq
