@@ -1,3 +1,4 @@
+```
 Disable kernel modules:
 
 echo "blacklist snd_bcm2835" >> /etc/modprobe.d/rpitx.conf
@@ -30,5 +31,4 @@ Disable Wifi and BT:
 
 echo "dtoverlay=disable-wifi" >> /boot/cmdline.txt
 echo "dtoverlay=disable-bt" >> /boot/cmdline.txt
-
-
+```
