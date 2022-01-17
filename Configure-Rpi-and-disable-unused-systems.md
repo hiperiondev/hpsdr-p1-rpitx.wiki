@@ -1,4 +1,10 @@
 ```
+/boot/config.txt 
+
+gpu_freq=250
+force_turbo=1
+gpu_mem=16
+
 Disable kernel modules:
 
 echo "blacklist snd_bcm2835" >> /etc/modprobe.d/rpitx.conf
