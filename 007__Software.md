@@ -1,4 +1,4 @@
-# Any software that uses the HPSDR version 1 protocol can be used. This is a list of some of these that I have tried with success 
+Any software that uses the HPSDR version 1 protocol can be used. This is a list of some of these that I have tried with success 
 ## Sdrangel
 https://github.com/f4exb/sdrangel.
 
