@@ -9,7 +9,7 @@ https://github.com/f4exb/sdrangel.
 - Configure output:
 - ![](https://github.com/f4exb/sdrangel/blob/master/doc/img/MetisMISO_plugin.png)
 - - (1) and (2): Select Tx
-- - (8): SR: 48k, Corr DC and IQ
+- - (8): SR: 48k
 - - (9): TX
 #### Transmitter plug-ins
 ##### Example
