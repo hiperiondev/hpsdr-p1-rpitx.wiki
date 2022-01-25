@@ -10,7 +10,7 @@ https://github.com/f4exb/sdrangel.
 - - (1) and (2): Select Tx
 - - (8): SR: 48k, Corr DC and IQ
 - - (9): TX
-#### Now you can add transmitter plug-ins
+#### Add transmitter plug-ins
 ##### Example:
 - (+) Channels
 - NFM Modulator
