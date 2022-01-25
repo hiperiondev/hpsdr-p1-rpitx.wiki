@@ -1,6 +1,4 @@
 ## Sdrangel:
-
-The Sdrangel program works perfectly with this transmitter:
 https://github.com/f4exb/sdrangel.
 
 ### Configuration:
