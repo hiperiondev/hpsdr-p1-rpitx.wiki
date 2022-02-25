@@ -1,4 +1,13 @@
-#### The configuration file has a tag structure similar to XML. 
+#### The configuration file has a tag structure similar to XML:
+Assumes that the source:
+- Is well-formed, and tags balance
+- Does not use "\<tag/\>"-style empty tags
+- Does not use attributes
+- Is encoded in UTF-8 or ASCII
+- Only uses entities &lt; &amp; &gt;
+- Only has text in leaf elements
+
+### Struct
 
 - #### global
 - - debug: true/false
